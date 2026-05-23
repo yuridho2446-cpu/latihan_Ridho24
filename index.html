@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - Game Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎮 TIC TAC TOE 🎮</h1>
+            <p class="subtitle">Bermain melawan AI</p>
+        </div>
+
+        <div class="game-info">
+            <div class="info-box">
+                <p class="label">Pemain</p>
+                <p class="symbol">❌</p>
+            </div>
+            <div class="info-box">
+                <p class="label">AI</p>
+                <p class="symbol">⭕</p>
+            </div>
+        </div>
+
+        <div class="status" id="status">Giliran Anda</div>
+
+        <div class="board" id="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+        </div>
+
+        <div class="score-board">
+            <div class="score-item">
+                <p>Menang</p>
+                <p class="score" id="wins">0</p>
+            </div>
+            <div class="score-item">
+                <p>Seri</p>
+                <p class="score" id="draws">0</p>
+            </div>
+            <div class="score-item">
+                <p>Kalah</p>
+                <p class="score" id="losses">0</p>
+            </div>
+        </div>
+
+        <button class="btn-restart" id="restartBtn">🔄 Main Lagi</button>
+        <button class="btn-reset" id="resetBtn">↻ Reset Skor</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
